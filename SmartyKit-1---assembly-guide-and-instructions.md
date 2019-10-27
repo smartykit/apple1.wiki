@@ -1,5 +1,5 @@
 # Welcome to the SmartyKit 1 assembly guide and instructions!
-Following simple steps you would be able to build your own Apple I-compatible computer out of our SmartyKit 1 kit (http://apple1.smartykit.org/).
+Following simple steps you would be able to build your own Apple I-compatible computer out of our SmartyKit 1 kit ([http://apple1.smartykit.org/](http://apple1.smartykit.org/)).
 
 Every kit goes with:
 * breadboards (4 + 1),
